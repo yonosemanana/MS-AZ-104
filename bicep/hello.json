@@ -1,0 +1,21 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+  "contentVersion": "1.0.0.0",
+  "metadata": {
+    "_generator": {
+      "name": "bicep",
+      "version": "0.42.1.51946",
+      "templateHash": "7281394275442307718"
+    }
+  },
+  "resources": [],
+  "outputs": {
+    "hello_message": {
+      "type": "string",
+      "metadata": {
+        "description": "Hello, world! with Bicep"
+      },
+      "value": "Hello, world!"
+    }
+  }
+}
